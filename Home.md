@@ -1,6 +1,6 @@
 Welcome to the ku-polls wiki!
 
-## Contents:
+## Contents
 * [Vision Statement](https://github.com/CondricNay/ku-polls/wiki/Vision-Statement)
 * [Development Plan](https://github.com/CondricNay/ku-polls/wiki/Development-Plan)
 * [Requirements](https://github.com/CondricNay/ku-polls/wiki/Requirements)
