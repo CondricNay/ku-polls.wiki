@@ -1,4 +1,4 @@
-# Welcome to the ku-polls wiki!
+Welcome to the ku-polls wiki!
 
 ## Contents:
 * [Vision Statement](https://github.com/CondricNay/ku-polls/wiki/Vision-Statement)
