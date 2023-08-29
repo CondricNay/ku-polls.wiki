@@ -49,4 +49,4 @@ At the start of each iteration, the project plan and project requirements are re
 * Github for source code repository, issue tracking, and automatic testing.
 * Github Wiki for project documents.
 * Github Project for backlog, task planning, and task boards iteration work management.
-* `vim` for coding.
+* `vscode` for coding.
