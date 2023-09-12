@@ -41,6 +41,13 @@ At the start of each iteration, the project plan and project requirements are re
 |:---------:|-----------|
 |     1     | Application displays a list of active polls and allows voting on each poll. |
 |           | Application shows total "votes" for each choice in a poll. The results are persistent across restarts. |
+|     2     | Enforce end dates for polls to restrict voting after the specified date. |
+|           | Implement a user-friendly navigation system that allows users to easily return to the polls list from any page. |
+|           | If a visitor enters the URL of an unpublished poll, redirect them to the polls list page. |
+|     3     | Introduce user authentication features, enabling users to log in and log out. |
+|           | Allow logged-in users to vote, but enforce a strict one-vote-per-poll policy. |
+|           | Provide users with the ability to change their votes on a poll during the voting period. |
+|           | Improve the user experience by indicating the user's previous choice when they revisit a poll they've already voted on. |
 
 ## Technology and Tools
 
