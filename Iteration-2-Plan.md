@@ -3,22 +3,22 @@
 Achieve an enhanced web application that builds upon the functionalities from Iteration 1.
 
 ## Milestone:
-The application should incorporate poll end dates, preventing voting after the end date.
-Enhanced navigation capabilities should be implemented, allowing visitors to easily return to the polls list or view results without voting.
-Formatting improvements should be made to both the poll detail and poll results pages.
-Unit tests should be automated and executed regularly to ensure code reliability.
-Code coverage metrics should be automatically generated and tracked to evaluate test coverage.
+1. The application should incorporate poll end dates, preventing voting after the end date.
+2. Enhanced navigation capabilities should be implemented, allowing visitors to easily return to the polls list or view results without voting.
+3. Formatting improvements should be made to both the poll detail and poll results pages.
+4. Unit tests should be automated and executed regularly to ensure code reliability.
+5. Code coverage metrics should be automatically generated and tracked to evaluate test coverage.
 
 ## Features:
-Polls will now have end dates, preventing voting once the end date has passed.
-Poll questions will include methods for checking if they are published and if voting is allowed, accompanied by unit tests.
-Navigation within the application will be improved to facilitate easy access to the polls list and results pages.
-The polls index page should provide direct links to the poll results.
-Formatting enhancements will be applied to the poll detail and results pages for better user experience.
-Unpublished poll URLs will redirect visitors to the polls list page to maintain security.
-Sensitive configuration data will be separated from the codebase.
-Automated unit tests will be set up to run regularly, ensuring the reliability of the application.
-Automatic code coverage analysis will be implemented to measure the effectiveness of unit test coverage.
+1. Polls will now have end dates, preventing voting once the end date has passed.
+2 Poll questions will include methods for checking if they are published and if voting is allowed, accompanied by unit tests.
+3. Navigation within the application will be improved to facilitate easy access to the polls list and results pages.
+4. The polls index page should provide direct links to the poll results.
+5. Formatting enhancements will be applied to the poll detail and results pages for better user experience.
+6. Unpublished poll URLs will redirect visitors to the polls list page to maintain security.
+7. Sensitive configuration data will be separated from the codebase.
+8. Automated unit tests will be set up to run regularly, ensuring the reliability of the application.
+9. Automatic code coverage analysis will be implemented to measure the effectiveness of unit test coverage.
 
 ## Acceptance Criteria:
 Visitors can no longer vote on polls once the end date has passed.
