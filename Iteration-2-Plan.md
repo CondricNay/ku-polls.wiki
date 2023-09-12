@@ -1,6 +1,5 @@
 ## Goal
-
-Achieve an enhanced web application that builds upon the functionalities from Iteration 1.
+Develop an enhanced web application that introduces features such as setting end dates for polls, improving navigation, and implementing robust code quality measures through unit testing and code coverage analysis.
 
 ## Milestone
 1. The application should incorporate poll end dates, preventing voting after the end date.
