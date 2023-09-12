@@ -1,15 +1,15 @@
-## Goal:
+## Goal
 
 Achieve an enhanced web application that builds upon the functionalities from Iteration 1.
 
-## Milestone:
+## Milestone
 1. The application should incorporate poll end dates, preventing voting after the end date.
 2. Enhanced navigation capabilities should be implemented, allowing visitors to easily return to the polls list or view results without voting.
 3. Formatting improvements should be made to both the poll detail and poll results pages.
 4. Unit tests should be automated and executed regularly to ensure code reliability.
 5. Code coverage metrics should be automatically generated and tracked to evaluate test coverage.
 
-## Features:
+## Features
 1. Polls will now have end dates, preventing voting once the end date has passed.
 2 Poll questions will include methods for checking if they are published and if voting is allowed, accompanied by unit tests.
 3. Navigation within the application will be improved to facilitate easy access to the polls list and results pages.
@@ -20,7 +20,7 @@ Achieve an enhanced web application that builds upon the functionalities from It
 8. Automated unit tests will be set up to run regularly, ensuring the reliability of the application.
 9. Automatic code coverage analysis will be implemented to measure the effectiveness of unit test coverage.
 
-## Acceptance Criteria:
+## Acceptance Criteria
 Visitors can no longer vote on polls once the end date has passed.
 Poll questions correctly display their publication status and whether voting is permitted, verified through unit tests.
 Improved navigation allows visitors to easily navigate to the polls list and results pages from any screen.
