@@ -4,7 +4,7 @@ Here's an explanation of the key elements in this domain model:
 ## Models:
 **Question**:
    - Represents a poll or survey question that users can answer.
-   - Contains attributes such as `choice` (referring to the available answer choices), `creator` (the user who created the question), `question_text` (the text of the question itself), `pub_date` (the date when the question is published), and `end_date` (the date when the question closes for voting).
+   - Contains attributes such as `choice` (referring to the available answer choices), `question_text` (the text of the question itself), `pub_date` (the date when the question is published), and `end_date` (the date when the question closes for voting).
 
 **Choice**:
    - Represents an individual answer choice for a question.
@@ -12,7 +12,7 @@ Here's an explanation of the key elements in this domain model:
 
 **User**:
    - Represents a user of the system.
-   - Contains attributes such as `username`, `password`, `email`, `first_name`, and `last_name` to store user information.
+   - Contains attributes such as `username` and `password` to store user information.
 
 **Vote**:
    - Represents a vote cast by a user for a specific choice in a question.
