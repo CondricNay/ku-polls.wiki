@@ -1,6 +1,7 @@
-![Domain KU Polls (Revised)](https://github.com/CondricNay/ku-polls/assets/108450436/97bdd221-110c-4365-9b4d-3fc806aa8a48)
+![Domain KU Polls (Revised)](https://github.com/CondricNay/ku-polls/assets/108450436/afd6a330-6abf-45c6-b31d-f683bf94a885)
 
 Here's an explanation of the key elements in this domain model:
+
 ## Models:
 **Question**:
    - Represents a poll or survey question that users can answer.
