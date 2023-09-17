@@ -1,7 +1,5 @@
 ![Domain KU Polls (Revised)](https://github.com/CondricNay/ku-polls/assets/108450436/97bdd221-110c-4365-9b4d-3fc806aa8a48)
 
-The domain model you've provided represents a simplified structure for a system related to polls and voting, and it's created using PlantUML notation. Here's an explanation of the key elements in this domain model:
-
 1. **Question**:
    - Represents a poll or survey question that users can answer.
    - Contains attributes such as `choice` (referring to the available answer choices), `creator` (the user who created the question), `question_text` (the text of the question itself), `pub_date` (the date when the question is published), and `end_date` (the date when the question closes for voting).
