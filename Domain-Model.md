@@ -1,19 +1,20 @@
 ![Domain KU Polls (Revised)](https://github.com/CondricNay/ku-polls/assets/108450436/97bdd221-110c-4365-9b4d-3fc806aa8a48)
 
 Here's an explanation of the key elements in this domain model:
-## Question:
+## Models:
+**Question**:
    - Represents a poll or survey question that users can answer.
    - Contains attributes such as `choice` (referring to the available answer choices), `creator` (the user who created the question), `question_text` (the text of the question itself), `pub_date` (the date when the question is published), and `end_date` (the date when the question closes for voting).
 
-## Choice:
+**Choice**:
    - Represents an individual answer choice for a question.
    - Contains attributes such as `question` (the question to which this choice belongs), `votes` (referring to the votes received for this choice), and `choice_text` (the text of the answer choice).
 
-## User:
+**User**:
    - Represents a user of the system.
    - Contains attributes such as `username`, `password`, `email`, `first_name`, and `last_name` to store user information.
 
-## Vote:
+**Vote**:
    - Represents a vote cast by a user for a specific choice in a question.
    - Contains attributes such as `choice` (the choice that was voted for) and `voter` (the user who cast the vote).
 
