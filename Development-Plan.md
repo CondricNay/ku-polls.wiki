@@ -48,6 +48,7 @@ At the start of each iteration, the project plan and project requirements are re
 |           | Allow logged-in users to vote, but enforce a strict one-vote-per-poll policy. |
 |           | Provide users with the ability to change their votes on a poll during the voting period. |
 |           | Improve the user experience by indicating the user's previous choice when they revisit a poll they've already voted on. |
+|     4     | Get the application ready for deployment |
 
 ## Technology and Tools
 
