@@ -19,5 +19,3 @@ This milestone focuses on achieving the following key objectives:
 2. **Installation Instructions:** Installation instructions are comprehensive and enable users to set up the application without difficulty.
 3. **"How to Run" Instructions:** "How to Run" instructions include virtual environment activation steps and allow users to start the application with ease.
 4. **Code Quality:** The codebase undergoes a successful review and cleanup, resulting in improved code organization and documentation.
-
-This milestone aims to enhance the application's accessibility, usability, and maintainability, ultimately benefiting both developers and end-users.
